@@ -8,7 +8,9 @@ csxx new HelloWorld
 csxx run HelloWorld
 ```
 
-The last command prints `Hello, CSharpX!`. To use the short command, run `brew tap csharpx/tap` once, then `brew install csharpx`.
+The last command prints `Hello, CSharpX!`. The fully qualified command above also works for reinstalls.
+
+To use the short name, run `brew tap csharpx/tap` first. If Homebrew requires explicit trust, [review the formula](Formula/csharpx.rb) and run `brew trust --formula csharpx/tap/csharpx` before `brew install csharpx`. Homebrew can remove this trust on uninstall. This preview is available through the tap only.
 
 ## Requirements
 
