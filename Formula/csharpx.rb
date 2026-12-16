@@ -1,23 +1,23 @@
 class Csharpx < Formula
   desc "Native compiler and SDK for the CSharpX language"
   homepage "https://github.com/CSharpX/csharpx-lang"
-  version "0.19.0-alpha.1"
+  version "0.28.0-alpha.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/CSharpX/csharpx-lang/releases/download/v0.19.0-alpha.1/csharpx-sdk-0.19.0-alpha.1-aarch64-apple-darwin.zip"
-      sha256 "f2c1f6b58d23d578d344ad28c051dc692a9c67bac905c3fbe5e140480343a4c8"
+      url "https://github.com/CSharpX/csharpx-lang/releases/download/v0.28.0-alpha.1/csharpx-sdk-0.28.0-alpha.1-aarch64-apple-darwin.zip"
+      sha256 "8ac420d9bb693357f018c03df67012c100ea293eb4f78d7592abb738efbd7713"
     end
     on_intel do
-      url "https://github.com/CSharpX/csharpx-lang/releases/download/v0.19.0-alpha.1/csharpx-sdk-0.19.0-alpha.1-x86_64-apple-darwin.zip"
-      sha256 "7363d54351ba61bb1c5d6ad6efeabf3b493e03972e71a181160a9ba4432855d6"
+      url "https://github.com/CSharpX/csharpx-lang/releases/download/v0.28.0-alpha.1/csharpx-sdk-0.28.0-alpha.1-x86_64-apple-darwin.zip"
+      sha256 "5db535bba3945bd5403b799c30c0e706b6fbf434aaa6aba5c2367d4ff462b5dc"
     end
   end
 
   on_linux do
-    url "https://github.com/CSharpX/csharpx-lang/releases/download/v0.19.0-alpha.1/csharpx-sdk-0.19.0-alpha.1-x86_64-unknown-linux-gnu.zip"
-    sha256 "373e2cfebe8de6e2bf6e931350a5c714cf6d7221edf8d60b06b77725f73556e2"
+    url "https://github.com/CSharpX/csharpx-lang/releases/download/v0.28.0-alpha.1/csharpx-sdk-0.28.0-alpha.1-x86_64-unknown-linux-gnu.zip"
+    sha256 "b63cb64f18c97c64acbb07724f2e81c085d39a4ce750e7a05397f712a900ede7"
     depends_on arch: :x86_64
     depends_on "llvm"
   end
